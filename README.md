@@ -1,14 +1,14 @@
-# 👨‍💻 Lautaro Varga  
+# Lautaro Varga  
 ### Técnico Superior en Desarrollo de Software | Desarrollador Junior
 
-Soy **Desarrollador Junior** con formación técnica y experiencia práctica en el desarrollo de **sistemas reales implementados en entornos productivos**.  
+**Desarrollador Junior** con formación técnica y experiencia práctica en el desarrollo de **sistemas reales implementados en entornos productivos**.  
 Busco mi **primer empleo en IT**, donde pueda seguir creciendo profesionalmente, aportar valor y consolidar mis conocimientos.
 
 Cuento con experiencia en análisis de requerimientos, desarrollo full stack y adaptación a cambios durante el ciclo de vida del proyecto.
 
 ---
 
-## 🚀 Stack Tecnológico
+## Stack Tecnológico
 
 ### Backend
 - **PHP** (PDO, arquitectura por capas)
@@ -34,7 +34,7 @@ Cuento con experiencia en análisis de requerimientos, desarrollo full stack y a
 
 ---
 
-## 🧠 Perfil Profesional
+## Perfil Profesional
 
 - Desarrollador **junior con título oficial**
 - Experiencia en **proyectos reales y vendidos**
@@ -45,20 +45,18 @@ Cuento con experiencia en análisis de requerimientos, desarrollo full stack y a
 
 ---
 
-## 📂 Proyectos Destacados
+## Proyectos Destacados
 
-### 🏛️ Sistema de Gestión – Concejo Municipal
+### Sistema de Gestión – Concejo Municipal
 🔹 Proyecto de alta complejidad  
 - Gestión documental con múltiples flujos de movimiento  
 - Análisis funcional profundo  
 - Requerimientos dinámicos durante el desarrollo  
 - Adaptación constante a nuevas necesidades  
 
-👉 Proyecto clave para demostrar capacidad de análisis y resolución de problemas.
-
 ---
 
-### 📚 Sistema de Librería – Stock & Tienda Online
+### Sistema de Librería – Stock & Tienda Online
 🔹 Proyecto **real vendido e implementado**  
 - Gestión de stock
 - Panel administrativo
@@ -66,12 +64,12 @@ Cuento con experiencia en análisis de requerimientos, desarrollo full stack y a
 - Integración con **Mercado Pago**
 - Bootstrap, SweetAlert, MySQL, PHP
 
-👉 Enlace:  
+Enlace:  
 https://github.com/lauasdasd/libreria
 
 ---
 
-### 💰 Préstamos Tercerizados
+### Préstamos Tercerizados
 🔹 Sistema de gestión financiera  
 - Integración con **APIs externas** (BCRA, DocuGest)
 - Gestión de préstamos
@@ -80,19 +78,19 @@ https://github.com/lauasdasd/libreria
 
 ---
 
-### 📊 Family Finance (Python + React)
+### Family Finance (Python + React)
 🔹 Aplicación para gestión de finanzas personales o de negocios  
 - Separación de cuentas por usuario
 - Ingresos y egresos
 - Backend en Python
 - Frontend en React
 
-👉 Enlace:  
+ Enlace:  
 https://github.com/lauasdasd/family-finance
 
 ---
 
-## 📚 Formación Complementaria
+## Formación Complementaria
 
 - Tecnicatura Superior en Desarrollo de Software
 - Curso de **Python** – BrainShock
@@ -101,7 +99,7 @@ https://github.com/lauasdasd/family-finance
 
 ---
 
-## 🎯 Objetivo Profesional
+## Objetivo Profesional
 
 Mi objetivo es incorporarme a un equipo de desarrollo como **Desarrollador Junior**, donde pueda:
 - Seguir aprendiendo
