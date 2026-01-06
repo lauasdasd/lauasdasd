@@ -11,24 +11,30 @@ Cuento con experiencia en análisis de requerimientos, desarrollo full stack y a
 ## Stack Tecnológico
 
 ### Backend
-- **PHP** (PDO, arquitectura por capas)
-- **Python**
+- PHP (PDO, arquitectura por capas)
+- Python
+- C#
+- Node.js
 
 ### Frontend
-- **HTML5**
-- **CSS3**
-- **Bootstrap**
-- **JavaScript**
-- **React**
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- TypeScript
+- React
+- Axios
 
 ### Bases de Datos
-- **MySQL**
+- MySQL
+- PostgreSQL
+- MongoDB
 
 ### Herramientas & Metodologías
 - Git & GitHub
 - Composer
-- APIs externas
-- **Metodologías ágiles**: Scrum y Kanban
+- APIs REST
+- Metodologías ágiles: Scrum y Kanban
 - Trabajo en equipo
 - Análisis funcional y resolución de problemas
 
